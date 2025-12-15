@@ -1,0 +1,22 @@
+{
+    "version": "1.0.2",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/alexiusacademia/gorcb/releases/download/v1.0.2/gorcb_1.0.2_windows_amd64.zip",
+            "bin": [
+                "gorcb.exe"
+            ],
+            "hash": "a6b1bc86ef2c7de8e81ab4b903848e31173dac4f9732a5ac56c92a27cf58bd66"
+        },
+        "arm64": {
+            "url": "https://github.com/alexiusacademia/gorcb/releases/download/v1.0.2/gorcb_1.0.2_windows_arm64.zip",
+            "bin": [
+                "gorcb.exe"
+            ],
+            "hash": "456a2fb4de309f4b80dea88792973f27fa46a57e1694df68dc5c73a34e13ba24"
+        }
+    },
+    "homepage": "https://github.com/alexiusacademia/gorcb",
+    "license": "MIT",
+    "description": "CLI tool for reinforced concrete beam design based on NSCP"
+}
